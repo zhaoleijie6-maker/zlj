@@ -1,0 +1,6 @@
+interface:
+  display_name: "CAJ2PDF Converter"
+  short_description: "Batch convert CNKI CAJ files to PDF."
+  default_prompt: "Use $caj2pdf-converter to convert the .caj files in this folder to PDF."
+policy:
+  allow_implicit_invocation: true

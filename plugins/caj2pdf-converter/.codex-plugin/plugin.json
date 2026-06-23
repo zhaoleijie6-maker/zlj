@@ -1,0 +1,20 @@
+{
+  "name": "caj2pdf-converter",
+  "version": "0.1.0+codex.20260623170809",
+  "description": "Convert CNKI .caj and KDH-style .caj files to PDF with bundled caj2pdf.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Caj2pdf Converter",
+    "shortDescription": "Batch convert CNKI CAJ files to PDF.",
+    "longDescription": "Use bundled caj2pdf scripts to inspect and batch convert .caj files, including KDH-style files when supported by caj2pdf.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "defaultPrompt": "Use caj2pdf-converter to convert the .caj files in this folder to PDF."
+  }
+}
